@@ -1,2 +1,3 @@
-# queue-ticket-ios
-iOS queue position demo and hosted XCTest coverage for Baremetal Jobs.
+# QueueTicket
+
+An iOS queue-position demo with two hosted XCTest cases. Open QueueTicket.xcodeproj, select the shared QueueTicket scheme and an iOS Simulator, then choose Product → Test.
